@@ -1,0 +1,176 @@
+/* ==========================================================================
+   ESTILOS COPIADOS Y OPTIMIZADOS PARA PROPUESTAS (estilos3.css)
+   ========================================================================== */
+
+/* RESET GENERAL */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CONSERVA TU FONDO Y FUENTE PRINCIPAL */
+body{
+    font-family: 'Open Sans', sans-serif;
+    background: #f3e9d2;
+}
+
+/* SIDEBAR (Barra lateral intacta) */
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 260px;
+    height: 100%;
+    background: linear-gradient(180deg, #8b6f47, #6f5636);
+    box-shadow: 4px 0 15px rgba(0,0,0,.3);
+    padding-top: 20px;
+}
+
+.menu-logo{
+    text-align: center;
+    padding: 15px;
+}
+
+.menu-logo img{
+    width: 130px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,.3);
+}
+
+.sidebar ul{
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sidebar ul li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 25px;
+    font-size: 18px;
+    transition: .3s;
+    border-left: 4px solid transparent;
+}
+
+.sidebar ul li a:hover{
+    background: #c9b48c;
+    color: #222;
+    padding-left: 35px;
+    border-left: 4px solid white;
+}
+
+/* CONTENIDO PRINCIPAL */
+.principal{
+    margin-left: 260px;
+    padding: 20px;
+}
+
+.titulo-lugares{
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 55px;
+    color: #2b2b2b;
+    margin: 30px 0;
+}
+
+/* ==========================================================================
+   ELEGANTE SECCIÓN DE PROPUESTAS (Diseño en cuadrícula de 2 columnas)
+   ========================================================================== */
+
+.contenedor-propuestas {
+    padding: 20px;
+    display: grid;
+    /* Crea una distribución elegante de 2 bloques por fila */
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* TARJETA INDIVIDUAL DE PROPUESTA */
+.tarjeta-propuesta {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.11);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.tarjeta-propuesta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+}
+
+/* DISEÑO DEL ICONO DESTACADO */
+.icono-propuesta {
+    font-size: 35px;
+    background: #f3e9d2;
+    padding: 12px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 65px;
+    height: 65px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* TEXTOS INTERNOS */
+.datos-propuesta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #0a2d5e;
+    margin-bottom: 10px;
+}
+
+.datos-propuesta p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* ==========================================================================
+   DISEÑO RESPONSIVO (Ajuste para móviles y pantallas pequeñas)
+   ========================================================================== */
+
+@media(max-width: 1100px){
+    .contenedor-propuestas {
+        grid-template-columns: 1fr; /* Pasa a 1 columna en pantallas medianas/tablets */
+    }
+}
+
+@media(max-width: 1024px){
+    .sidebar{
+        width: 200px;
+    }
+    .principal{
+        margin-left: 200px;
+    }
+}
+
+@media(max-width: 650px){
+    .sidebar{
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+    .principal{
+        margin-left: 0;
+    }
+    .titulo-lugares{
+        font-size: 40px;
+    }
+    .tarjeta-propuesta {
+        flex-direction: column; /* Pone el icono arriba del texto en celulares */
+        align-items: center;
+        text-align: center;
+    }
+    .datos-propuesta p {
+        text-align: center;
+    }
+}

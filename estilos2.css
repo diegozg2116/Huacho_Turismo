@@ -1,0 +1,173 @@
+/* ==========================================================================
+   ESTILOS COPIADOS Y OPTIMIZADOS PARA INTEGRANTES (estilos2.css)
+   ========================================================================== */
+
+/* RESET GENERAL */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CONSERVA TU FONDO Y FUENTE PRINCIPAL */
+body{
+    font-family: 'Open Sans', sans-serif;
+    background: #f3e9d2;
+}
+
+/* SIDEBAR (Barra lateral intacta) */
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 260px;
+    height: 100%;
+    background: linear-gradient(180deg, #8b6f47, #6f5636);
+    box-shadow: 4px 0 15px rgba(0,0,0,.3);
+    padding-top: 20px;
+}
+
+.menu-logo{
+    text-align: center;
+    padding: 15px;
+}
+
+.menu-logo img{
+    width: 130px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,.3);
+}
+
+.sidebar ul{
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sidebar ul li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 25px;
+    font-size: 18px;
+    transition: .3s;
+    border-left: 4px solid transparent;
+}
+
+.sidebar ul li a:hover{
+    background: #c9b48c;
+    color: #222;
+    padding-left: 35px;
+    border-left: 4px solid white;
+}
+
+/* CONTENIDO PRINCIPAL */
+.principal{
+    margin-left: 260px;
+    padding: 20px;
+}
+
+.titulo-lugares{
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 55px;
+    color: #2b2b2b;
+    margin: 30px 0;
+}
+
+/* ==========================================================================
+   ESTRUCTURA DE INTEGRANTES (Filas de 3 como en tu boceto)
+   ========================================================================== */
+
+.contenedor-integrantes {
+    background: #f3e9d2;
+    padding: 20px;
+    display: grid;
+    /* Fuerza una cuadrícula perfecta de 3 columnas del mismo tamaño */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    align-items: start;
+}
+
+/* TARJETA INDIVIDUAL */
+.tarjeta-integrante {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+    transition: .3s;
+}
+
+.tarjeta-integrante:hover {
+    transform: translateY(-8px);
+}
+
+/* CONTENEDOR DE LA FOTO Y FOTO CIRCULAR */
+.foto-integrante {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.foto-integrante img {
+    width: 120px !important;
+    height: 120px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    border: 5px solid #c9b48c;
+    box-shadow: 0 4px 10px rgba(0,0,0,.25);
+}
+
+/* TEXTOS INTERNOS */
+.datos-integrante h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #0a2d5e;
+    margin-bottom: 12px;
+}
+
+.datos-integrante p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.datos-integrante b {
+    color: #8b6f47;
+}
+
+/* VERSIÓN MÓVIL Y TABLETS */
+@media(max-width: 1024px){
+    .sidebar{
+        width: 200px;
+    }
+    .principal{
+        margin-left: 200px;
+    }
+    .contenedor-integrantes{
+        grid-template-columns: repeat(2, 1fr); /* 2 por fila en pantallas medianas */
+    }
+}
+
+@media(max-width: 650px){
+    .sidebar{
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+    .principal{
+        margin-left: 0;
+    }
+    .titulo-lugares{
+        font-size: 40px;
+    }
+    .contenedor-integrantes{
+        grid-template-columns: 1fr; /* 1 por fila en celulares */
+        padding: 10px;
+    }
+}
